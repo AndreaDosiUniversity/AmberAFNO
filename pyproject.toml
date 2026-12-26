@@ -1,0 +1,15 @@
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+# Keep the distributed sources byte-for-byte identical for checkpoint compatibility.
+extend-exclude = [
+    "tests/reference_trainers",
+    "unetr_pp/network_architecture",
+    "unetr_pp/run/run_training.py",
+    "unetr_pp/run/__init__.py",
+    "unetr_pp/utilities/__init__.py",
+    "unetr_pp/utilities/nd_softmax.py",
+    "unetr_pp/utilities/to_torch.py",
+    "unetr_pp/utilities/random_stuff.py",
+    "unetr_pp/training/learning_rate/poly_lr.py",
+]
